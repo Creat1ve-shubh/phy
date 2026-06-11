@@ -153,6 +153,19 @@ export default function XRaySpectrum() {
           { label: "Kα energy", math: "E_{K\\alpha} = 13.6 \\times \\frac{3}{4}(Z-1)^2 \\text{ eV}" },
           { label: "Kβ energy", math: "E_{K\\beta} = 13.6 \\times \\frac{8}{9}(Z-1)^2 \\text{ eV}" },
         ]}
+        symbols={[
+          { sym: "\\lambda_{\\min}", meaning: "Minimum X-ray wavelength", value: "m" },
+          { sym: "h", meaning: "Planck's constant", value: "6.626×10⁻³⁴ J·s" },
+          { sym: "c", meaning: "Speed of light", value: "3×10⁸ m/s" },
+          { sym: "e", meaning: "Elementary charge", value: "1.602×10⁻¹⁹ C" },
+          { sym: "V", meaning: "Accelerating voltage", value: "V" },
+          { sym: "\\nu", meaning: "Frequency of characteristic X-ray", value: "Hz" },
+          { sym: "a", meaning: "Proportionality constant in Moseley's law" },
+          { sym: "Z", meaning: "Atomic number of the target element" },
+          { sym: "b", meaning: "Screening constant", value: "≈1 for K-series, ≈7.4 for L-series" },
+          { sym: "E_{K\\alpha}", meaning: "Energy of Kα X-ray photon", value: "eV" },
+          { sym: "E_{K\\beta}", meaning: "Energy of Kβ X-ray photon", value: "eV" },
+        ]}
       />
 
       <MemoryBox>

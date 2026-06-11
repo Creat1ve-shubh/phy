@@ -101,6 +101,16 @@ export default function WavePacket() {
           { label: "Non-relativistic limit", math: "v_p = \\frac{v}{2}, \\quad v_g = v" },
         ]}
         note="Non-relativistic: E = p²/2m, so vₚ = p/2m = v/2 and vg = p/m = v."
+        symbols={[
+          { sym: "v_p", meaning: "Phase velocity", value: "m/s" },
+          { sym: "\\omega", meaning: "Angular frequency", value: "rad/s" },
+          { sym: "k", meaning: "Wave number", value: "rad/m" },
+          { sym: "E", meaning: "Energy", value: "J" },
+          { sym: "p", meaning: "Momentum", value: "kg·m/s" },
+          { sym: "c", meaning: "Speed of light", value: "3×10⁸ m/s" },
+          { sym: "v", meaning: "Particle velocity", value: "m/s" },
+          { sym: "v_g", meaning: "Group velocity", value: "m/s" },
+        ]}
       />
 
       <MemoryBox>

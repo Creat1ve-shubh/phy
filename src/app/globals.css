@@ -504,3 +504,70 @@ body {
     padding-bottom: env(safe-area-inset-bottom);
   }
 }
+
+/* ── Symbol Table ── */
+.symbol-table {
+  margin-top: 1rem;
+  background: rgba(9, 9, 11, 0.5);
+  border: 1px solid rgba(63, 63, 70, 0.4);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  min-width: 0;
+}
+
+.symbol-table-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #52525b;
+  margin-bottom: 0.5rem;
+}
+
+.symbol-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.3rem 1.25rem;
+}
+
+.symbol-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  min-width: 0;
+}
+
+.symbol-sym {
+  font-size: 0.88rem;
+  color: #a1a1aa;
+  flex-shrink: 0;
+  min-width: 2rem;
+}
+
+.symbol-eq {
+  color: #3f3f46;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.symbol-meaning {
+  font-size: 0.82rem;
+  color: #71717a;
+  line-height: 1.4;
+  min-width: 0;
+}
+
+.symbol-value {
+  color: #52525b;
+  font-style: italic;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 480px) {
+  .symbol-grid {
+    grid-template-columns: 1fr;
+  }
+  .symbol-sym { font-size: 0.82rem; }
+  .symbol-meaning { font-size: 0.78rem; }
+}
+

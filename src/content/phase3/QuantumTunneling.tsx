@@ -130,6 +130,16 @@ export default function QuantumTunneling() {
             math: "T = \\frac{1}{1 + \\frac{V_0^2 \\sinh^2(\\kappa L)}{4E(V_0 - E)}}",
           },
         ]}
+        symbols={[
+          { sym: "T", meaning: "Transmission probability coefficient" },
+          { sym: "R", meaning: "Reflection probability coefficient" },
+          { sym: "\\kappa", meaning: "Decay constant inside barrier", value: "m⁻¹" },
+          { sym: "L", meaning: "Barrier width", value: "m" },
+          { sym: "m", meaning: "Particle mass", value: "kg" },
+          { sym: "V_0", meaning: "Potential barrier height", value: "J" },
+          { sym: "E", meaning: "Particle energy", value: "J" },
+          { sym: "\\hbar", meaning: "Reduced Planck's constant", value: "1.055×10⁻³⁴ J·s" },
+        ]}
       />
 
       <MemoryBox>

@@ -124,6 +124,16 @@ export default function Polarization() {
             math: "\\theta_B + \\theta_r = 90°",
           },
         ]}
+        symbols={[
+          { sym: "I", meaning: "Transmitted intensity", value: "W/m²" },
+          { sym: "I_0", meaning: "Initial intensity", value: "W/m²" },
+          { sym: "\\theta", meaning: "Angle between polarization direction and transmission axis", value: "rad or °" },
+          { sym: "\\theta_B", meaning: "Brewster's angle (polarizing angle)", value: "rad or °" },
+          { sym: "\\mu", meaning: "Refractive index ratio (n₂/n₁)" },
+          { sym: "n_1", meaning: "Refractive index of first medium" },
+          { sym: "n_2", meaning: "Refractive index of second medium" },
+          { sym: "\\theta_r", meaning: "Angle of refraction", value: "rad or °" },
+        ]}
       />
 
       <MemoryBox>

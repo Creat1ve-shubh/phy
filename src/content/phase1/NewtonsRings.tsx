@@ -91,6 +91,16 @@ export default function NewtonsRings() {
           },
         ]}
         note="The centre is dark in reflected light (path diff = λ/2 at contact point)."
+        symbols={[
+          { sym: "t", meaning: "Thickness of air film", value: "m" },
+          { sym: "r", meaning: "Radial distance from center", value: "m" },
+          { sym: "R", meaning: "Radius of curvature of lens", value: "m" },
+          { sym: "r_n", meaning: "Radius of nth ring", value: "m" },
+          { sym: "n", meaning: "Ring number (order)", value: "integer" },
+          { sym: "\\lambda", meaning: "Wavelength of light", value: "m" },
+          { sym: "D_n", meaning: "Diameter of nth ring", value: "m" },
+          { sym: "p", meaning: "Number of rings between measurements", value: "integer" },
+        ]}
       />
 
       <MemoryBox>

@@ -107,6 +107,18 @@ export default function MultiSlitGratings() {
           },
         ]}
         note="m = order number, N = total number of slits, f = focal length of focusing lens."
+        symbols={[
+          { sym: "d", meaning: "Grating element (slit spacing)", value: "m" },
+          { sym: "\\theta", meaning: "Angle of diffraction", value: "rad" },
+          { sym: "m", meaning: "Order of spectrum", value: "integer" },
+          { sym: "\\lambda", meaning: "Wavelength", value: "m" },
+          { sym: "\\frac{d\\theta}{d\\lambda}", meaning: "Angular dispersion", value: "rad/m" },
+          { sym: "R", meaning: "Resolving power" },
+          { sym: "\\Delta\\lambda_{\\min}", meaning: "Minimum resolvable wavelength difference", value: "m" },
+          { sym: "N", meaning: "Total number of illuminated slits" },
+          { sym: "\\frac{dy}{d\\lambda}", meaning: "Linear dispersion", value: "m/m" },
+          { sym: "f", meaning: "Focal length of lens", value: "m" },
+        ]}
       />
 
       <ConceptBox title="Resolving Power = mN">

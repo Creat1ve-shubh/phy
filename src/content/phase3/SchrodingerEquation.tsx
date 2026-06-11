@@ -113,6 +113,18 @@ export default function SchrodingerEquation() {
             math: "\\hat{H} = -\\frac{\\hbar^2}{2m}\\frac{d^2}{dx^2} + V(x)",
           },
         ]}
+        symbols={[
+          { sym: "\\hbar", meaning: "Reduced Planck's constant", value: "1.055×10⁻³⁴ J·s" },
+          { sym: "m", meaning: "Mass of the particle", value: "kg" },
+          { sym: "\\psi", meaning: "Time-independent wave function" },
+          { sym: "x", meaning: "Position", value: "m" },
+          { sym: "V(x)", meaning: "Potential energy function", value: "J" },
+          { sym: "E", meaning: "Total energy (eigenvalue)", value: "J" },
+          { sym: "i", meaning: "Imaginary unit", value: "√-1" },
+          { sym: "\\Psi", meaning: "Time-dependent wave function" },
+          { sym: "t", meaning: "Time", value: "s" },
+          { sym: "\\hat{H}", meaning: "Hamiltonian operator" },
+        ]}
       />
 
       <ExamBox>

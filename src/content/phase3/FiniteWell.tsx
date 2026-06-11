@@ -112,6 +112,16 @@ export default function FiniteWell() {
           { label: "Penetration depth", math: "\\delta = \\frac{1}{\\kappa} = \\frac{\\hbar}{\\sqrt{2m(V_0 - E)}}" },
           { label: "Bound state condition", math: "k\\tan(kL/2) = \\kappa \\text{ (symmetric states)}" },
         ]}
+        symbols={[
+          { sym: "k", meaning: "Wave number inside the well", value: "rad/m" },
+          { sym: "\\kappa", meaning: "Decay constant outside the well", value: "m⁻¹" },
+          { sym: "m", meaning: "Mass of the particle", value: "kg" },
+          { sym: "E", meaning: "Energy of the particle", value: "J" },
+          { sym: "\\hbar", meaning: "Reduced Planck's constant", value: "1.055×10⁻³⁴ J·s" },
+          { sym: "V_0", meaning: "Potential barrier height", value: "J" },
+          { sym: "\\delta", meaning: "Penetration depth", value: "m" },
+          { sym: "L", meaning: "Width of the potential well", value: "m" },
+        ]}
       />
 
       <MemoryBox>

@@ -154,6 +154,20 @@ export default function Superconductivity() {
           { label: "BCS energy gap (T → 0)", math: "2\\Delta(0) \\approx 3.52\\, k_B T_c" },
           { label: "London penetration depth", math: "\\lambda_L = \\sqrt{\\frac{m}{\\mu_0 n_s e^2}}" },
         ]}
+        symbols={[
+          { sym: "B_{\\text{inside}}", meaning: "Magnetic flux density inside", value: "T" },
+          { sym: "T_c", meaning: "Critical temperature", value: "K" },
+          { sym: "H_c", meaning: "Critical magnetic field", value: "A/m" },
+          { sym: "H_c(0)", meaning: "Critical magnetic field at 0 K", value: "A/m" },
+          { sym: "\\chi", meaning: "Magnetic susceptibility" },
+          { sym: "\\Delta(0)", meaning: "Energy gap at 0 K", value: "eV" },
+          { sym: "k_B", meaning: "Boltzmann constant", value: "1.38×10⁻²³ J/K" },
+          { sym: "\\lambda_L", meaning: "London penetration depth", value: "m" },
+          { sym: "m", meaning: "Mass of electron", value: "kg" },
+          { sym: "\\mu_0", meaning: "Vacuum permeability", value: "4π×10⁻⁷ T·m/A" },
+          { sym: "n_s", meaning: "Density of superconducting electrons", value: "m⁻³" },
+          { sym: "e", meaning: "Elementary charge", value: "C" },
+        ]}
       />
 
       <MemoryBox>

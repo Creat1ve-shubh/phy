@@ -116,6 +116,21 @@ export default function DeBroglieWaves() {
             math: "\\nu = \\frac{E}{h} = \\frac{mc^2}{h}",
           },
         ]}
+        symbols={[
+          { sym: "\\lambda", meaning: "de Broglie wavelength", value: "m" },
+          { sym: "h", meaning: "Planck's constant", value: "6.626×10⁻³⁴ J·s" },
+          { sym: "m", meaning: "Mass of the particle", value: "kg" },
+          { sym: "v", meaning: "Velocity of the particle", value: "m/s" },
+          { sym: "p", meaning: "Momentum", value: "kg·m/s" },
+          { sym: "e", meaning: "Elementary charge", value: "1.602×10⁻¹⁹ C" },
+          { sym: "V", meaning: "Accelerating potential", value: "V" },
+          { sym: "d", meaning: "Interplanar spacing in crystal", value: "m" },
+          { sym: "\\phi", meaning: "Diffraction angle", value: "rad or °" },
+          { sym: "n", meaning: "Order of diffraction", value: "integer" },
+          { sym: "\\nu", meaning: "de Broglie frequency", value: "Hz" },
+          { sym: "E", meaning: "Total energy", value: "J" },
+          { sym: "c", meaning: "Speed of light", value: "3×10⁸ m/s" },
+        ]}
       />
 
       <MemoryBox>

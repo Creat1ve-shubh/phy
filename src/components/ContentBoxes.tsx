@@ -1,6 +1,7 @@
 import React from "react";
 import Latex from "./Latex";
 import { Sigma, Lightbulb, PenLine, Target, Brain, Flame } from "lucide-react";
+import SymbolTable, { Symbol } from "./SymbolTable";
 
 /* ─── Most Asked Badge ─── */
 export function MostAskedBadge({ label = "Most Asked" }: { label?: string }) {
@@ -17,9 +18,10 @@ interface FormulaBoxProps {
   formulas: { label: string; math: string }[];
   note?: string;
   mostAsked?: boolean;
+  symbols?: Symbol[];
 }
 
-export function FormulaBox({ title, formulas, note, mostAsked }: FormulaBoxProps) {
+export function FormulaBox({ title, formulas, note, mostAsked, symbols }: FormulaBoxProps) {
   return (
     <div className={`formula-box ${mostAsked ? "hot-topic" : ""}`}>
       <div className="formula-label flex items-center gap-1.5">
@@ -35,9 +37,11 @@ export function FormulaBox({ title, formulas, note, mostAsked }: FormulaBoxProps
         ))}
       </div>
       {note && <p className="text-zinc-500 text-xs mt-3 italic">{note}</p>}
+      {symbols && symbols.length > 0 && <SymbolTable symbols={symbols} />}
     </div>
   );
 }
+
 
 /* ─── Key Concept Box ─── */
 interface ConceptBoxProps {

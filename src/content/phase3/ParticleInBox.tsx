@@ -141,6 +141,18 @@ export default function ParticleInBox() {
             math: "\\Delta E_{n \\to n+1} = (2n+1)E_1",
           },
         ]}
+        symbols={[
+          { sym: "E_n", meaning: "Energy of the nth state", value: "J or eV" },
+          { sym: "n", meaning: "Quantum number", value: "1, 2, 3, ..." },
+          { sym: "h", meaning: "Planck's constant", value: "6.626×10⁻³⁴ J·s" },
+          { sym: "m", meaning: "Mass of the particle", value: "kg" },
+          { sym: "L", meaning: "Length of the box", value: "m" },
+          { sym: "\\hbar", meaning: "Reduced Planck's constant", value: "1.055×10⁻³⁴ J·s" },
+          { sym: "\\psi_n(x)", meaning: "Wave function of the nth state" },
+          { sym: "x", meaning: "Position within the box", value: "0 ≤ x ≤ L" },
+          { sym: "E_1", meaning: "Ground state energy (Zero-point energy)", value: "J or eV" },
+          { sym: "\\Delta E", meaning: "Energy difference between states", value: "J or eV" },
+        ]}
       />
 
       <MemoryBox>

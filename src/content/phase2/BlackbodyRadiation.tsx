@@ -193,6 +193,20 @@ export default function BlackbodyRadiation() {
             math: "u(\\lambda, T) = \\frac{8\\pi hc}{\\lambda^5} \\cdot \\frac{1}{e^{hc/\\lambda k_BT} - 1}",
           },
         ]}
+        symbols={[
+          { sym: "E", meaning: "Total emitted energy per unit area per unit time", value: "W/m²" },
+          { sym: "\\sigma", meaning: "Stefan-Boltzmann constant", value: "5.67×10⁻⁸ W/(m²·K⁴)" },
+          { sym: "T", meaning: "Absolute temperature", value: "K" },
+          { sym: "\\lambda_{\\max}", meaning: "Wavelength at peak intensity", value: "m" },
+          { sym: "b", meaning: "Wien's displacement constant", value: "2.898×10⁻³ m·K" },
+          { sym: "u(\\nu, T)", meaning: "Energy density per unit frequency", value: "J/m³·Hz" },
+          { sym: "\\nu", meaning: "Frequency", value: "Hz" },
+          { sym: "c", meaning: "Speed of light", value: "3×10⁸ m/s" },
+          { sym: "k_B", meaning: "Boltzmann constant", value: "1.38×10⁻²³ J/K" },
+          { sym: "h", meaning: "Planck's constant", value: "6.626×10⁻³⁴ J·s" },
+          { sym: "\\lambda", meaning: "Wavelength", value: "m" },
+          { sym: "u(\\lambda, T)", meaning: "Energy density per unit wavelength", value: "J/m⁴" },
+        ]}
       />
 
       <ExamBox>

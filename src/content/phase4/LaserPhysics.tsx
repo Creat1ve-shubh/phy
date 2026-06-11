@@ -168,6 +168,18 @@ export default function LaserPhysics() {
           { label: "Rate of stimulated emission", math: "R_{\\text{stim}} = B_{21} \\cdot N_2 \\cdot u(\\nu)" },
           { label: "Population inversion condition", math: "N_2 > N_1 \\text{ (for net amplification)}" },
         ]}
+        symbols={[
+          { sym: "A_{21}", meaning: "Einstein coefficient for spontaneous emission", value: "s⁻¹" },
+          { sym: "B_{21}", meaning: "Einstein coefficient for stimulated emission", value: "m³/(J·s²)" },
+          { sym: "B_{12}", meaning: "Einstein coefficient for absorption", value: "m³/(J·s²)" },
+          { sym: "h", meaning: "Planck's constant", value: "6.626×10⁻³⁴ J·s" },
+          { sym: "\\nu", meaning: "Frequency of radiation", value: "Hz" },
+          { sym: "c", meaning: "Speed of light", value: "3×10⁸ m/s" },
+          { sym: "R_{\\text{stim}}", meaning: "Rate of stimulated emission" },
+          { sym: "N_2", meaning: "Number of atoms in excited state" },
+          { sym: "N_1", meaning: "Number of atoms in lower state" },
+          { sym: "u(\\nu)", meaning: "Spectral energy density", value: "J/m³·Hz" },
+        ]}
       />
 
       <MemoryBox>

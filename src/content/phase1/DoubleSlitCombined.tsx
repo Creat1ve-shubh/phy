@@ -97,6 +97,17 @@ export default function DoubleSlitCombined() {
             math: "m_{\\text{missing}} = \\frac{d}{a}, \\; \\frac{2d}{a}, \\; \\frac{3d}{a}, \\ldots",
           },
         ]}
+        symbols={[
+          { sym: "I", meaning: "Combined intensity", value: "W/m²" },
+          { sym: "I_0", meaning: "Maximum central intensity", value: "W/m²" },
+          { sym: "\\alpha", meaning: "Phase parameter for diffraction", value: "rad" },
+          { sym: "\\delta", meaning: "Phase difference for interference", value: "rad" },
+          { sym: "a", meaning: "Slit width", value: "m" },
+          { sym: "d", meaning: "Slit separation", value: "m" },
+          { sym: "\\theta", meaning: "Angular position", value: "rad" },
+          { sym: "\\lambda", meaning: "Wavelength", value: "m" },
+          { sym: "m", meaning: "Order of interference maximum" },
+        ]}
       />
 
       <MemoryBox>

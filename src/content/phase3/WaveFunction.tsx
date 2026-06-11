@@ -63,6 +63,16 @@ export default function WaveFunction() {
           { label: "Expectation value of x", math: "\\langle x \\rangle = \\int \\Psi^*\\, x\\, \\Psi\\,dx" },
           { label: "Expectation value of p", math: "\\langle p \\rangle = \\int \\Psi^*\\left(-i\\hbar\\frac{\\partial}{\\partial x}\\right)\\Psi\\,dx" },
         ]}
+        symbols={[
+          { sym: "P(x)", meaning: "Probability density", value: "m⁻¹" },
+          { sym: "\\Psi(x,t)", meaning: "Time-dependent wave function" },
+          { sym: "\\Psi^*", meaning: "Complex conjugate of wave function" },
+          { sym: "x", meaning: "Position", value: "m" },
+          { sym: "\\langle x \\rangle", meaning: "Expectation value of position", value: "m" },
+          { sym: "\\langle p \\rangle", meaning: "Expectation value of momentum", value: "kg·m/s" },
+          { sym: "i", meaning: "Imaginary unit", value: "√-1" },
+          { sym: "\\hbar", meaning: "Reduced Planck's constant", value: "1.055×10⁻³⁴ J·s" },
+        ]}
       />
 
       <MemoryBox>

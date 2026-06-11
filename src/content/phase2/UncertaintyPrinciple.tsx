@@ -97,6 +97,15 @@ export default function UncertaintyPrinciple() {
           { label: "Angular", math: "\\Delta L \\cdot \\Delta\\theta \\geq \\frac{\\hbar}{2}" },
         ]}
         note="ℏ = h/2π = 1.055 × 10⁻³⁴ J·s. Some texts use ℏ instead of ℏ/2 as the lower bound."
+        symbols={[
+          { sym: "\\Delta x", meaning: "Uncertainty in position", value: "m" },
+          { sym: "\\Delta p_x", meaning: "Uncertainty in momentum", value: "kg·m/s" },
+          { sym: "\\hbar", meaning: "Reduced Planck's constant (h/2π)", value: "1.055×10⁻³⁴ J·s" },
+          { sym: "\\Delta E", meaning: "Uncertainty in energy", value: "J" },
+          { sym: "\\Delta t", meaning: "Uncertainty in time (lifetime)", value: "s" },
+          { sym: "\\Delta L", meaning: "Uncertainty in angular momentum", value: "J·s" },
+          { sym: "\\Delta\\theta", meaning: "Uncertainty in angular position", value: "rad" },
+        ]}
       />
 
       <MemoryBox>

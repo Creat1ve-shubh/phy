@@ -103,6 +103,14 @@ export default function ThinFilmInterference() {
           },
         ]}
         note="For transmitted light, conditions for bright and dark are swapped."
+        symbols={[
+          { sym: "\\Delta", meaning: "Path difference", value: "m" },
+          { sym: "\\mu", meaning: "Refractive index of film" },
+          { sym: "t", meaning: "Thickness of film", value: "m" },
+          { sym: "r", meaning: "Angle of refraction", value: "rad" },
+          { sym: "\\lambda", meaning: "Wavelength of light in vacuum", value: "m" },
+          { sym: "n", meaning: "Order of interference", value: "integer" },
+        ]}
       />
 
       <ExamBox>

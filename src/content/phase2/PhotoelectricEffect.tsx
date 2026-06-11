@@ -135,6 +135,18 @@ export default function PhotoelectricEffect() {
           { label: "Threshold frequency", math: "\\nu_0 = \\frac{\\phi}{h}" },
           { label: "Threshold wavelength", math: "\\lambda_0 = \\frac{hc}{\\phi}" },
         ]}
+        symbols={[
+          { sym: "h", meaning: "Planck's constant", value: "6.626×10⁻³⁴ J·s" },
+          { sym: "\\nu", meaning: "Frequency of incident light", value: "Hz" },
+          { sym: "\\phi", meaning: "Work function of the material", value: "J or eV" },
+          { sym: "m", meaning: "Mass of electron", value: "9.11×10⁻³¹ kg" },
+          { sym: "v_{\\max}", meaning: "Maximum velocity of emitted electron", value: "m/s" },
+          { sym: "e", meaning: "Elementary charge", value: "1.602×10⁻¹⁹ C" },
+          { sym: "V_0", meaning: "Stopping potential", value: "V" },
+          { sym: "\\nu_0", meaning: "Threshold frequency", value: "Hz" },
+          { sym: "\\lambda_0", meaning: "Threshold wavelength", value: "m" },
+          { sym: "c", meaning: "Speed of light", value: "3×10⁸ m/s" },
+        ]}
       />
 
       <ExamBox>

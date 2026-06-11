@@ -72,6 +72,14 @@ export default function CircularAperture() {
           },
         ]}
         note="f is the focal length of the lens; D is the aperture diameter."
+        symbols={[
+          { sym: "\\theta_1", meaning: "Angle of first minimum", value: "rad" },
+          { sym: "\\lambda", meaning: "Wavelength of light", value: "m" },
+          { sym: "D", meaning: "Diameter of aperture", value: "m" },
+          { sym: "\\theta_R", meaning: "Rayleigh criterion angle", value: "rad" },
+          { sym: "\\Delta x_{\\min}", meaning: "Minimum resolvable distance", value: "m" },
+          { sym: "f", meaning: "Focal length of lens", value: "m" },
+        ]}
       />
 
       <MemoryBox>

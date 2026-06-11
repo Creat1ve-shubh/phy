@@ -132,6 +132,19 @@ export default function YoungsDoubleSlit() {
           { label: "Fringe width", math: "\\beta = \\frac{\\lambda D}{d}" },
           { label: "Intensity", math: "I = 4I_0\\cos^2\\!\\left(\\frac{\\phi}{2}\\right), \\quad \\phi = \\frac{2\\pi d\\sin\\theta}{\\lambda}" },
         ]}
+        symbols={[
+          { sym: "\\Delta", meaning: "Path difference", value: "m" },
+          { sym: "d", meaning: "Slit separation", value: "m" },
+          { sym: "\\theta", meaning: "Angular position", value: "rad" },
+          { sym: "y", meaning: "Position on screen", value: "m" },
+          { sym: "D", meaning: "Distance to screen", value: "m" },
+          { sym: "n", meaning: "Order of fringe", value: "integer" },
+          { sym: "\\lambda", meaning: "Wavelength", value: "m" },
+          { sym: "\\beta", meaning: "Fringe width", value: "m" },
+          { sym: "I", meaning: "Resultant intensity", value: "W/m²" },
+          { sym: "I_0", meaning: "Intensity of one slit", value: "W/m²" },
+          { sym: "\\phi", meaning: "Phase difference", value: "rad" },
+        ]}
       />
 
       <ExamBox>

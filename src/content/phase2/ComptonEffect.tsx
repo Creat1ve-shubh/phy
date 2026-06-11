@@ -164,6 +164,19 @@ export default function ComptonEffect() {
           },
         ]}
         note="Maximum shift occurs at φ = 180° (back-scatter): Δλ_max = 2h/mₑc = 0.0485 Å"
+        symbols={[
+          { sym: "\\Delta\\lambda", meaning: "Compton wavelength shift", value: "m" },
+          { sym: "\\lambda'", meaning: "Scattered photon wavelength", value: "m" },
+          { sym: "\\lambda", meaning: "Incident photon wavelength", value: "m" },
+          { sym: "h", meaning: "Planck's constant", value: "6.626×10⁻³⁴ J·s" },
+          { sym: "m_e", meaning: "Electron rest mass", value: "9.11×10⁻³¹ kg" },
+          { sym: "c", meaning: "Speed of light", value: "3×10⁸ m/s" },
+          { sym: "\\phi", meaning: "Photon scattering angle", value: "rad or °" },
+          { sym: "\\lambda_C", meaning: "Compton wavelength of electron", value: "2.426×10⁻¹² m" },
+          { sym: "E", meaning: "Photon energy", value: "J or eV" },
+          { sym: "\\nu", meaning: "Photon frequency", value: "Hz" },
+          { sym: "p", meaning: "Photon momentum", value: "kg·m/s" },
+        ]}
       />
 
       <ConceptBox title="Special Cases of Scattering Angle">

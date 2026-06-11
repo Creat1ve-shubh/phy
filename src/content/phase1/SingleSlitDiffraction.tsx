@@ -129,6 +129,15 @@ export default function SingleSlitDiffraction() {
             math: "a\\sin\\theta \\approx \\left(m + \\tfrac{1}{2}\\right)\\lambda",
           },
         ]}
+        symbols={[
+          { sym: "a", meaning: "Slit width", value: "m" },
+          { sym: "\\theta", meaning: "Diffraction angle", value: "rad" },
+          { sym: "m", meaning: "Order of minimum/maximum", value: "integer" },
+          { sym: "\\lambda", meaning: "Wavelength of light", value: "m" },
+          { sym: "I", meaning: "Intensity at angle θ", value: "W/m²" },
+          { sym: "I_0", meaning: "Maximum intensity (central max)", value: "W/m²" },
+          { sym: "\\alpha", meaning: "Phase parameter", value: "rad" },
+        ]}
       />
 
       <MemoryBox>

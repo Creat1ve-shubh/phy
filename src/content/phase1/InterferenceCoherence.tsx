@@ -74,6 +74,17 @@ export default function InterferenceCoherence() {
           },
         ]}
         note="Δν is the bandwidth of the source; Δλ is the spectral width."
+        symbols={[
+          { sym: "L_c", meaning: "Coherence length", value: "m" },
+          { sym: "\\tau_c", meaning: "Coherence time", value: "s" },
+          { sym: "c", meaning: "Speed of light", value: "3×10⁸ m/s" },
+          { sym: "\\Delta\\nu", meaning: "Frequency bandwidth", value: "Hz" },
+          { sym: "\\Delta\\lambda", meaning: "Spectral width", value: "m" },
+          { sym: "E", meaning: "Electric field" },
+          { sym: "\\omega", meaning: "Angular frequency", value: "rad/s" },
+          { sym: "\\phi", meaning: "Phase difference", value: "rad" },
+          { sym: "I", meaning: "Intensity", value: "W/m²" },
+        ]}
       />
 
       <ConceptBox title="Conditions for Sustained Interference">
